@@ -1,0 +1,54 @@
+
+/* Base Styles */
+:root {
+  --primary: #8F4672;
+  --primary-dark: #6B3556;
+  --secondary: #F3E8EF;
+  --bg-dark: #121212;
+  --bg-surface: #1E1E1E;
+  --border: #2C2C2C;
+  --text-white: #FFFFFF;
+  --text-muted: #A0A0A0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Component Styles */
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.product-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.product-card:hover {
+  border-color: var(--secondary);
+  transform: translateY(-4px);
+}
+
+/* Add more styles as needed... */
